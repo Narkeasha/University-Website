@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>University Website Design - one and only NK</title>
+    <!-- connect the css file -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<!-- font style link -->
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@500&family=Playfair+Display:ital,wght@1,600&display=swap" rel="stylesheet">
+</head>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.2/css/fontawesome.min.css" integrity="sha384-BY+fdrpOd3gfeRvTSMT+VUZmA728cfF9Z2G42xpaRkUGu2i3DyzpTURDo5A6CaLK" crossorigin="anonymous">
+<body>
+    <section class="sub-header">
+        <nav> 
+            <a href="index.html"> <img src="foto/logo.png"></a>
+            <div class="nav-links" id="navLinks">
+                <i class="fa fa-xmark" onclick="hideMenu()"></i>
+                <ul>
+                    <li><a href="index.html">HOME</a></li>
+                    <li><a href="about.html">ABOUT</a></li>
+                    <li><a href="course.html">COURSE</a></li>
+                    <li><a href="blog.html">BLOG</a></li>
+                    <li><a href="contact.html">CONTACT</a></li>
+                </ul>
+            </div>
+            <i class="fa fa-bars" onclick="showMenu()"></i>
+        </nav>
+        <h1>Our Certificate & Online Programs For 2024</h1>
+
+    </section>
+
+<!------THE BLOGPAGE TO CONNECT TO INDEX-->
+<!---ADDING BLOG PAGE CONTENT-->
+<section class="blog-content">
+    <div class="row">
+        <div class="blog-left">
+            <img src="foto/certificate.png" >
+            <h2>Our Certificate & Online Programs For 2023</h2>
+            <p>A giraffe is a tall, long-necked mammal native to Africa, recognized for its distinctive spotted coat and unique, elongated neck, making it the world's tallest land animal. </p>
+            <br>
+            <p>A leopard is a sleek and powerful big cat, known for its distinctive golden coat adorned with rosette patterns. This carnivorous mammal is stealthy and agile, inhabiting various regions across Africa and Asia.</p>
+            <br> 
+            <p>
+                An owl is a nocturnal bird of prey characterized by its distinctive round face, forward-facing eyes, and silent flight. Known for its keen hunting skills and diverse species worldwide, owls are revered for their wisdom and adaptability in various ecosystems.</p>
+            <br>
+            <p>An octopus is a highly intelligent marine creature with a soft, gelatinous body and eight arms adorned with suckers. Known for its remarkable problem-solving abilities, camouflage skills, and flexibility, the octopus is a fascinating cephalopod that inhabits oceans around the globe.</p>
+            <div class="comment-box">
+                <h3>Leave A Comment</h3>
+                <form class="comment-form">
+                    <input type="text", placeholder="Enter a Name">
+                    <input type="text", placeholder="Enter a Name">
+                    <textarea rows="5" placeholder="Your Comment" ></textarea>
+                    <button type="sumbmit"class="hero-btn red-btn">POST COMMENT</button>
+
+                </form>
+            </div>
+        </div>
+        <div class="blog-right">
+        <h3>Post Categories</h3>
+            <div>
+                <span>Business Analytics</span>
+                <span>21</span>
+            </div>
+            <div>
+                <span>Data Analytics</span>
+                <span>23</span>
+            </div>
+            <div>
+                <span>Machine Learning</span>
+                <span>32</span>
+            </div>
+            <div>
+                <span>Computer Science</span>
+                <span>34</span>
+            </div>
+            <div>
+                <span>AutoCAD</span>
+                <span>42</span>
+             </div>
+            <div>
+                <span>Journalism</span>
+                <span>22</span>
+            </div>
+            <div>
+                <span>Commerce</span>
+                <span>30</span>
+            </div>
+        </div>
+     </div>
+</section>
+
+
+<!-- FOOTERRRRRRR-->
+<section class="footer">
+    <h4>About Us</h4>
+    <p> "At Azuratez University, we're dedicated to fostering brilliance in an environment of beauty, <br> offering a transformative educational experience where innovation meets inspiration."</p>
+    <div class="icons">
+        <i class="fa-brands fa-facebook" aria-hidden="true"></i>
+        <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+        <i class="fa-brands fa-pinterest" aria-hidden="true"></i>
+        <i class="fa-brands fa-twitter" aria-hidden="true"></i>
+    </div>
+    <p>Made with <i class="fa-brands fa-heart-o" aria-hidden="true"></i> By Me NK</p>
+    <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+</section>
+
+<!---JAVSSCRIPT FOR JOGGLE MENU------>
+<script>
+    var navLinks= document.getElementById("navLinks")
+    function showMenu(){
+        navLinks.style.right ="0";
+    }
+    function hideMenu(){
+        navLinks.style.right ="-200px";
+    }
+</script>
+</body>
+</html>
